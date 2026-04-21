@@ -1,0 +1,6 @@
+@Bai4_HostAddress = http://localhost:5189
+
+GET {{Bai4_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
